@@ -1,0 +1,50 @@
+{
+    "name": "my_console",
+    "language": "cpp",
+    "standard": "c++20",
+    "buildSystem": "single",
+    "runtime": "console",
+    "packages": [],
+    "compilerFlags": [],
+    "linkerFlags": [],
+    "cmakeOptions": {},
+    "mesonOptions": {},
+    "cmakeGenerator": "ninja",
+    "cmakePreset": "",
+    "cmakeReleasePreset": "",
+    "cmakeTarget": "main",
+    "runTarget": "",
+    "buildTarget": "",
+    "buildArguments": [],
+    "artifactPath": null,
+    "sourceDir": "src",
+    "runArguments": [],
+    "precompiledHeader": null,
+    "compilerCache": true,
+    "performanceOverlay": false,
+    "readOnly": false,
+    "appearance": {
+        "icon": "auto",
+        "color": "auto"
+    },
+    "widget": {
+        "image": null
+    },
+    "export": {
+        "appName": "my_console",
+        "packageId": "io.nativeforge.user.my_console",
+        "versionName": "1.0",
+        "versionCode": 1,
+        "orientation": "unspecified",
+        "abis": [],
+        "iconPath": null,
+        "iconFill": true,
+        "immersive": true,
+        "keepScreenOn": false,
+        "bundleAssets": true,
+        "releaseBuild": false,
+        "format": "apk",
+        "signingKeyId": null,
+        "permissions": []
+    }
+}
